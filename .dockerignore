@@ -5,7 +5,7 @@ dev
 docs
 licenses
 node_modules
-pairdrop-cli
+secdrop-cli
 *.md
 *.yml
 Dockerfile

@@ -1,3 +1,5 @@
+> **SecDrop** é um fork do [PairDrop](https://github.com/schlagmichdoch/PairDrop) com criptografia de ponta a ponta no modo WebSocket ([detalhes](ws-e2e.md)). Este guia vem do projeto original: links para `pairdrop.net`, imagens Docker e releases continuam apontando para o PairDrop original.
+
 # Technical Documentation
 ## Encryption, WebRTC, STUN and TURN
 
@@ -13,13 +15,13 @@ as you only know your local ip address \
 if behind a NAT (router).
 
 The transfer of the signaling info is done by the \
-PairDrop / Snapdrop server using secure websockets. \
+SecDrop / Snapdrop server using secure websockets. \
 After that the channel itself is completely peer-to-peer \
 and all info can only be decrypted by the receiver. \
 When the two peers are on the same network \
 or when they are not behind any NAT system \
 (which they are always for classic \
-Snapdrop and for not paired users on PairDrop) \
+Snapdrop and for not paired users on SecDrop) \
 the files are send directly peer-to-peer.
 
 When a user is behind a NAT (behind a router) \
@@ -65,7 +67,7 @@ It goes one step further by making the data persistent \
 and available offline if implemented to a PWA.
 
 All secrets a client has saved to its database \
-are sent to the PairDrop server. \
+are sent to the SecDrop server. \
 Peers with a common secret are discoverable \
 to each other analog to peers with the same \
 IP address are discoverable by each other.
