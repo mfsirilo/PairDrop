@@ -25,13 +25,13 @@
         "x-instructions_data-drop-bg": "प्राप्तकर्ता चुनने के लिए छोड़ें",
         "x-instructions-share-mode_desktop": "{{descriptor}} भेजने के लिए क्लिक करें",
         "x-instructions-share-mode_mobile": "{{descriptor}} भेजने के लिए टैप करें",
-        "activate-share-mode-base": "भेजने के लिए अन्य डिवाइस पर PairDrop खोलें",
+        "activate-share-mode-base": "भेजने के लिए अन्य डिवाइस पर SecDrop खोलें",
         "activate-share-mode-and-other-file": "और 1 अन्य फ़ाइल",
         "activate-share-mode-and-other-files-plural": "और {{count}} अन्य फ़ाइल",
         "activate-share-mode-shared-text": "भेजा गया टेक्स्ट",
         "activate-share-mode-shared-file": "साझा फ़ाइल",
         "activate-share-mode-shared-files-plural": "{{count}} साझा फ़ाइलें",
-        "webrtc-requirement": "इस PairDrop इंस्टेंस का उपयोग करने के लिए, WebRTC सक्षम होना चाहिए!"
+        "webrtc-requirement": "इस SecDrop इंस्टेंस का उपयोग करने के लिए, WebRTC सक्षम होना चाहिए!"
     },
     "footer": {
         "known-as": "आपका नाम है:",
